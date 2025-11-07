@@ -1,0 +1,10 @@
+
+➡️ Higher Pupil–Teacher Ratio (PTR), Early Marriage, and Teen Pregnancy rates show strong POSITIVE correlation.
+   → These are leading contributors to increased dropout rates.
+
+➡️ Female Education (10+ years schooling, literacy), and better School Infrastructure (Electricity, Library, Toilets)
+   show strong NEGATIVE correlation.
+   → Districts with better educational environments have significantly lower dropout rates.
+
+➡️ Random Forest confirms this — Women's Education and PTR emerge as the two dominant factors
+   explaining variance in dropout rates across districts.

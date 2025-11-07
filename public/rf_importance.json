@@ -1,0 +1,58 @@
+[
+  {
+    "Readable Name": "Teen Pregnancy Rate (%)",
+    "Importance": 0.014600857643313345
+  },
+  {
+    "Readable Name": "Households with Safe Drinking Water (%)",
+    "Importance": 0.0172021092039451
+  },
+  {
+    "Readable Name": "Women (6+) Who Ever Attended School (%)",
+    "Importance": 0.02427277860023535
+  },
+  {
+    "Readable Name": "Women Married Before 18 (%)",
+    "Importance": 0.024596338656331453
+  },
+  {
+    "Readable Name": "Schools with Functional Toilets (%)",
+    "Importance": 0.025444244772534208
+  },
+  {
+    "Readable Name": "Use of Modern Family Planning (%)",
+    "Importance": 0.026049232905225442
+  },
+  {
+    "Readable Name": "Households with Improved Sanitation (%)",
+    "Importance": 0.035094334090373644
+  },
+  {
+    "Readable Name": "Female Literacy Rate (%)",
+    "Importance": 0.035444816075255646
+  },
+  {
+    "Readable Name": "Households with Electricity (%)",
+    "Importance": 0.03686842448325016
+  },
+  {
+    "Readable Name": "Households with Health Insurance (%)",
+    "Importance": 0.07217393406770588
+  },
+  {
+    "Readable Name": "Schools with Library (%)",
+    "Importance": 0.09102816122844322
+  },
+  {
+    "Readable Name": "Schools with Electricity (%)",
+    "Importance": 0.12636130618711675
+  },
+  {
+    "Readable Name": "Pupil\u2013Teacher Ratio",
+    "Importance": 0.19647606468908563
+  },
+  {
+    "Readable Name": "Women with 10+ Years of Schooling (%)",
+    "Importance": 0.2743873973971843
+  }
+]

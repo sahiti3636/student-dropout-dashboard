@@ -1,0 +1,72 @@
+[
+  {
+    "Readable Name": "Women with 10+ Years of Schooling (%)",
+    "Correlation": -0.5961840405534656,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Female Literacy Rate (%)",
+    "Correlation": -0.5199762368745817,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Schools with Electricity (%)",
+    "Correlation": -0.4860427875006239,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Households with Improved Sanitation (%)",
+    "Correlation": -0.4567372280246356,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Households with Electricity (%)",
+    "Correlation": -0.42132843786722907,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Women (6+) Who Ever Attended School (%)",
+    "Correlation": -0.39601660296313934,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Schools with Library (%)",
+    "Correlation": -0.3942246030786292,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Use of Modern Family Planning (%)",
+    "Correlation": -0.3549639274988884,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Households with Health Insurance (%)",
+    "Correlation": -0.26400202426109465,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Households with Safe Drinking Water (%)",
+    "Correlation": -0.16606323045551474,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Schools with Functional Toilets (%)",
+    "Correlation": -0.09880063548831619,
+    "Effect": "Dropout Reducing Factors"
+  },
+  {
+    "Readable Name": "Teen Pregnancy Rate (%)",
+    "Correlation": 0.30737648368660286,
+    "Effect": "High Dropout Factors"
+  },
+  {
+    "Readable Name": "Women Married Before 18 (%)",
+    "Correlation": 0.46334270482738443,
+    "Effect": "High Dropout Factors"
+  },
+  {
+    "Readable Name": "Pupil\u2013Teacher Ratio",
+    "Correlation": 0.5643769408796682,
+    "Effect": "High Dropout Factors"
+  }
+]
